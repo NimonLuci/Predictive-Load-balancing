@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+backend/Predibal/
+venv/
+env/
+*.venv/
+
+# Backend runtime data
+backend/data/
+
+# Node
+node_modules/
+
+# Large raw simulation log (regenerate with training_scripts/lb_dataset_sim_v2_4_topology.py)
+model3_data/lb_all_runs_v2_4.csv
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db

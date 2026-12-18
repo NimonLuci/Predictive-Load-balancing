@@ -1,0 +1,1894 @@
+{
+  "catalog_size": 163,
+  "n_min": 1,
+  "n_max": 20,
+  "n1_count": 12,
+  "n2_count": 22,
+  "n_ge3_count": 129,
+  "elapsed_seconds": 1.3753811910000877,
+  "results": [
+    {
+      "config_id": "M1CFG-001",
+      "n": 2,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 2
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-002",
+      "n": 1,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi_zero2w_512_wifi": 1
+      },
+      "selected_topology": "none",
+      "candidate_simulation_count": 0,
+      "topology_required": false
+    },
+    {
+      "config_id": "M1CFG-003",
+      "n": 1,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi3bplus_1_eth": 1
+      },
+      "selected_topology": "none",
+      "candidate_simulation_count": 0,
+      "topology_required": false
+    },
+    {
+      "config_id": "M1CFG-004",
+      "n": 9,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_4_eth": 9
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-005",
+      "n": 4,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 3,
+        "pi_zero2w_512_wifi": 1
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-006",
+      "n": 2,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 2
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-007",
+      "n": 7,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 6,
+        "pi5_2_eth": 1
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-008",
+      "n": 20,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 20
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-009",
+      "n": 1,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi2b_1_eth": 1
+      },
+      "selected_topology": "none",
+      "candidate_simulation_count": 0,
+      "topology_required": false
+    },
+    {
+      "config_id": "M1CFG-010",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi2b_1_eth": 1,
+        "pi5_2_eth": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-011",
+      "n": 1,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 1
+      },
+      "selected_topology": "none",
+      "candidate_simulation_count": 0,
+      "topology_required": false
+    },
+    {
+      "config_id": "M1CFG-012",
+      "n": 9,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 8
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-013",
+      "n": 6,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 6
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-014",
+      "n": 1,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1
+      },
+      "selected_topology": "none",
+      "candidate_simulation_count": 0,
+      "topology_required": false
+    },
+    {
+      "config_id": "M1CFG-015",
+      "n": 18,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 18
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-016",
+      "n": 4,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 4
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-017",
+      "n": 5,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 5
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-018",
+      "n": 9,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 9
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-019",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi1bplus_512_eth": 1,
+        "pi3bplus_1_eth": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-020",
+      "n": 10,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_8_eth": 10
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-021",
+      "n": 3,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_8_eth": 3
+      },
+      "selected_topology": "ring",
+      "candidate_simulation_count": 3,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-022",
+      "n": 3,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi3bplus_1_eth": 1,
+        "pi5_2_eth": 2
+      },
+      "selected_topology": "ring",
+      "candidate_simulation_count": 3,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-023",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi1bplus_512_eth": 1,
+        "pi2b_1_eth": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-024",
+      "n": 1,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi4b_8_eth": 1
+      },
+      "selected_topology": "none",
+      "candidate_simulation_count": 0,
+      "topology_required": false
+    },
+    {
+      "config_id": "M1CFG-025",
+      "n": 3,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 3
+      },
+      "selected_topology": "ring",
+      "candidate_simulation_count": 3,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-026",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-027",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi3bplus_1_eth": 1,
+        "pi5_2_eth": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-028",
+      "n": 16,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 16
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-029",
+      "n": 1,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi4b_2_eth": 1
+      },
+      "selected_topology": "none",
+      "candidate_simulation_count": 0,
+      "topology_required": false
+    },
+    {
+      "config_id": "M1CFG-030",
+      "n": 10,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 10
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-031",
+      "n": 1,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_8_eth": 1
+      },
+      "selected_topology": "none",
+      "candidate_simulation_count": 0,
+      "topology_required": false
+    },
+    {
+      "config_id": "M1CFG-032",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi3bplus_1_eth": 1,
+        "pi_zero2w_512_wifi": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-033",
+      "n": 8,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 7,
+        "pi_zero2w_512_wifi": 1
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-034",
+      "n": 15,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 15
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-035",
+      "n": 14,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 14
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-036",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi1bplus_512_eth": 1,
+        "pi_zero2w_512_wifi": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-037",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi1bplus_512_eth": 1,
+        "pi4b_1_eth": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-038",
+      "n": 1,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi4b_4_eth": 1
+      },
+      "selected_topology": "none",
+      "candidate_simulation_count": 0,
+      "topology_required": false
+    },
+    {
+      "config_id": "M1CFG-039",
+      "n": 7,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 7
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-040",
+      "n": 8,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 8
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-041",
+      "n": 12,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 12
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-042",
+      "n": 4,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi1bplus_512_eth": 1,
+        "pi5_2_eth": 3
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-043",
+      "n": 7,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 7
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-044",
+      "n": 1,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_4_eth": 1
+      },
+      "selected_topology": "none",
+      "candidate_simulation_count": 0,
+      "topology_required": false
+    },
+    {
+      "config_id": "M1CFG-045",
+      "n": 11,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 11
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-046",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi3bplus_1_eth": 1,
+        "pi4b_1_eth": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-047",
+      "n": 13,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 13
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-048",
+      "n": 4,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 3
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-049",
+      "n": 13,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 11,
+        "pi_zero2w_512_wifi": 2
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-050",
+      "n": 3,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 2
+      },
+      "selected_topology": "ring",
+      "candidate_simulation_count": 3,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-051",
+      "n": 20,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 20
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-052",
+      "n": 4,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_2_eth": 1,
+        "pi5_2_eth": 3
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-053",
+      "n": 4,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 3,
+        "pi5_2_eth": 1
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-054",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi2b_1_eth": 1,
+        "pi4b_1_eth": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-055",
+      "n": 11,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 10,
+        "pi_zero2w_512_wifi": 1
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-056",
+      "n": 16,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 14,
+        "pi_zero2w_512_wifi": 2
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-057",
+      "n": 6,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_8_eth": 6
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-058",
+      "n": 4,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 4
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-059",
+      "n": 4,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_16_eth": 4
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-060",
+      "n": 20,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_8_eth": 20
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-061",
+      "n": 19,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 3,
+        "pi5_2_eth": 16
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-062",
+      "n": 1,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi1bplus_512_eth": 1
+      },
+      "selected_topology": "none",
+      "candidate_simulation_count": 0,
+      "topology_required": false
+    },
+    {
+      "config_id": "M1CFG-063",
+      "n": 11,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 9,
+        "pi_zero2w_512_wifi": 2
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-064",
+      "n": 3,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 2,
+        "pi5_2_eth": 1
+      },
+      "selected_topology": "ring",
+      "candidate_simulation_count": 3,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-065",
+      "n": 17,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 17
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-066",
+      "n": 3,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi1bplus_512_eth": 1,
+        "pi5_2_eth": 2
+      },
+      "selected_topology": "ring",
+      "candidate_simulation_count": 3,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-067",
+      "n": 15,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 13,
+        "pi_zero2w_512_wifi": 2
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-068",
+      "n": 2,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_4_eth": 2
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-069",
+      "n": 5,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 4
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-070",
+      "n": 13,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 13
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-071",
+      "n": 8,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 8
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-072",
+      "n": 19,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 19
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-073",
+      "n": 7,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 6
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-074",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_2_eth": 1,
+        "pi5_2_eth": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-075",
+      "n": 11,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 10
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-076",
+      "n": 3,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 3
+      },
+      "selected_topology": "ring",
+      "candidate_simulation_count": 3,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-077",
+      "n": 12,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_4_eth": 12
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-078",
+      "n": 3,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 2,
+        "pi_zero2w_512_wifi": 1
+      },
+      "selected_topology": "ring",
+      "candidate_simulation_count": 3,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-079",
+      "n": 16,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 15
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-080",
+      "n": 4,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi3bplus_1_eth": 1,
+        "pi4b_1_eth": 3
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-081",
+      "n": 3,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 1,
+        "pi_zero2w_512_wifi": 2
+      },
+      "selected_topology": "ring",
+      "candidate_simulation_count": 3,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-082",
+      "n": 4,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi3bplus_1_eth": 1,
+        "pi5_2_eth": 3
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-083",
+      "n": 13,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 12,
+        "pi5_2_eth": 1
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-084",
+      "n": 4,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_4_eth": 4
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-085",
+      "n": 16,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi3bplus_1_eth": 1,
+        "pi4b_1_eth": 15
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-086",
+      "n": 2,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi4b_4_eth": 2
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-087",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 1,
+        "pi_zero2w_512_wifi": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-088",
+      "n": 20,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_16_eth": 20
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-089",
+      "n": 16,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 16
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-090",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi_zero2w_512_wifi": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-091",
+      "n": 14,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_4_eth": 14
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-092",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi2b_1_eth": 1,
+        "pi3bplus_1_eth": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-093",
+      "n": 6,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 5
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-094",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi2b_1_eth": 1,
+        "pi_zero2w_512_wifi": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-095",
+      "n": 5,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 5
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-096",
+      "n": 8,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 7
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-097",
+      "n": 9,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi1bplus_512_eth": 1,
+        "pi5_2_eth": 8
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-098",
+      "n": 7,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 5,
+        "pi_zero2w_512_wifi": 2
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-099",
+      "n": 18,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi1bplus_512_eth": 1,
+        "pi5_2_eth": 17
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-100",
+      "n": 3,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi3bplus_1_eth": 1,
+        "pi4b_1_eth": 2
+      },
+      "selected_topology": "ring",
+      "candidate_simulation_count": 3,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-101",
+      "n": 17,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 16
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-102",
+      "n": 5,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_8_eth": 5
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-103",
+      "n": 13,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi1bplus_512_eth": 1,
+        "pi5_2_eth": 12
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-104",
+      "n": 9,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_16_eth": 9
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-105",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_4_eth": 1,
+        "pi5_4_eth": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-106",
+      "n": 19,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 18,
+        "pi_zero2w_512_wifi": 1
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-107",
+      "n": 5,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 3,
+        "pi_zero2w_512_wifi": 2
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-108",
+      "n": 11,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_16_eth": 11
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-109",
+      "n": 15,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_4_eth": 15
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-110",
+      "n": 5,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 4,
+        "pi_zero2w_512_wifi": 1
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-111",
+      "n": 7,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi1bplus_512_eth": 1,
+        "pi5_2_eth": 6
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-112",
+      "n": 2,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi1bplus_512_eth": 1,
+        "pi5_2_eth": 1
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-113",
+      "n": 3,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_4_eth": 3
+      },
+      "selected_topology": "ring",
+      "candidate_simulation_count": 3,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-114",
+      "n": 5,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi1bplus_512_eth": 1,
+        "pi5_2_eth": 4
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-115",
+      "n": 10,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 10
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-116",
+      "n": 8,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_4_eth": 1,
+        "pi5_4_eth": 7
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-117",
+      "n": 10,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 8,
+        "pi_zero2w_512_wifi": 2
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-118",
+      "n": 16,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 15,
+        "pi_zero2w_512_wifi": 1
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-119",
+      "n": 13,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_4_eth": 1,
+        "pi5_4_eth": 12
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-120",
+      "n": 13,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 12
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-121",
+      "n": 6,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi1bplus_512_eth": 1,
+        "pi5_2_eth": 5
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-122",
+      "n": 19,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 19
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-123",
+      "n": 19,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 18
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-124",
+      "n": 18,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 17,
+        "pi_zero2w_512_wifi": 1
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-125",
+      "n": 7,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_8_eth": 7
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-126",
+      "n": 3,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_2_eth": 2,
+        "pi5_2_eth": 1
+      },
+      "selected_topology": "ring",
+      "candidate_simulation_count": 3,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-127",
+      "n": 6,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_4_eth": 6
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-128",
+      "n": 7,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi3bplus_1_eth": 1,
+        "pi5_2_eth": 6
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-129",
+      "n": 2,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_8_eth": 2
+      },
+      "selected_topology": "point_to_point",
+      "candidate_simulation_count": 0,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-130",
+      "n": 15,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_8_eth": 15
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-131",
+      "n": 12,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 11
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-132",
+      "n": 7,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_4_eth": 7
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-133",
+      "n": 15,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 14
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-134",
+      "n": 1,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_16_eth": 1
+      },
+      "selected_topology": "none",
+      "candidate_simulation_count": 0,
+      "topology_required": false
+    },
+    {
+      "config_id": "M1CFG-135",
+      "n": 8,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_2_eth": 1,
+        "pi5_2_eth": 7
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-136",
+      "n": 18,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 17
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-137",
+      "n": 16,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_8_eth": 1,
+        "pi5_8_eth": 15
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-138",
+      "n": 19,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi3bplus_1_eth": 1,
+        "pi4b_1_eth": 18
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-139",
+      "n": 10,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_4_eth": 10
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-140",
+      "n": 16,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 15,
+        "pi5_2_eth": 1
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-141",
+      "n": 7,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 6,
+        "pi_zero2w_512_wifi": 1
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-142",
+      "n": 6,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 4,
+        "pi_zero2w_512_wifi": 2
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-143",
+      "n": 18,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_4_eth": 18
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-144",
+      "n": 5,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_4_eth": 5
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-145",
+      "n": 12,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi5_2_eth": 11,
+        "pi_zero2w_512_wifi": 1
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-146",
+      "n": 5,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi3bplus_1_eth": 1,
+        "pi5_2_eth": 4
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-147",
+      "n": 12,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi1bplus_512_eth": 1,
+        "pi5_2_eth": 11
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-148",
+      "n": 16,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi2b_1_eth": 1,
+        "pi5_2_eth": 15
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-149",
+      "n": 13,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_8_eth": 6,
+        "pi5_8_eth": 7
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-150",
+      "n": 19,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_4_eth": 19
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-151",
+      "n": 19,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_8_eth": 19
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-152",
+      "n": 8,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_4_eth": 8
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-153",
+      "n": 19,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_2_eth": 1,
+        "pi5_2_eth": 18
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-154",
+      "n": 3,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi2b_1_eth": 1,
+        "pi5_2_eth": 2
+      },
+      "selected_topology": "ring",
+      "candidate_simulation_count": 3,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-155",
+      "n": 8,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 2,
+        "pi5_2_eth": 6
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-156",
+      "n": 4,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_8_eth": 4
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-157",
+      "n": 18,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_16_eth": 18
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-158",
+      "n": 5,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_4_eth": 1,
+        "pi5_4_eth": 4
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-159",
+      "n": 6,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi3bplus_1_eth": 1,
+        "pi5_2_eth": 5
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-160",
+      "n": 10,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_1_eth": 1,
+        "pi5_2_eth": 9
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-161",
+      "n": 5,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_2_eth": 1,
+        "pi5_2_eth": 4
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-162",
+      "n": 18,
+      "heterogeneous": false,
+      "cluster_node_type_counts": {
+        "pi5_8_eth": 18
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    },
+    {
+      "config_id": "M1CFG-163",
+      "n": 15,
+      "heterogeneous": true,
+      "cluster_node_type_counts": {
+        "pi4b_4_eth": 1,
+        "pi5_4_eth": 14
+      },
+      "selected_topology": "mesh",
+      "candidate_simulation_count": 5,
+      "topology_required": true
+    }
+  ]
+}

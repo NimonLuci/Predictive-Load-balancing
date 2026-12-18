@@ -1,0 +1,73 @@
+{
+  "version": "rpi-cluster-model1-hybrid-v2.2",
+  "record_fields": {
+    "input_spec": [
+      "task",
+      "domain",
+      "operation",
+      "request_rate_rps",
+      "payload_kb",
+      "memory_per_request_mb",
+      "is_bursty",
+      "burst_factor",
+      "latency_target_ms",
+      "parallelism",
+      "deployment_preference",
+      "base_work_factor",
+      "load_scale",
+      "normalized_work_factor",
+      "lam_lb",
+      "payload_per_work_unit_kb"
+    ],
+    "model1_target": [
+      "n",
+      "deployment_mode",
+      "load_balancer_required",
+      "planning_status",
+      "cluster_nodes",
+      "cluster_node_type_counts"
+    ],
+    "cluster_node": [
+      "node_id",
+      "node_type_id",
+      "model",
+      "generation",
+      "ram_gb",
+      "cpu",
+      "cpu_cores",
+      "cpu_ghz",
+      "network_type",
+      "network_mbps",
+      "mu",
+      "capacity",
+      "transfer_time",
+      "effective_capacity",
+      "role"
+    ],
+    "load_balancer_input": [
+      "mu",
+      "n",
+      "lam",
+      "transfer_time",
+      "capacity",
+      "is_bursty",
+      "payload_per_work_unit_kb"
+    ],
+    "derived_check": [
+      "total_mu",
+      "total_effective_capacity",
+      "utilization",
+      "effective_utilization",
+      "burst_adjusted_utilization",
+      "burst_adjusted_effective_utilization",
+      "burst_adjusted_lambda",
+      "planning_status",
+      "capacity_total",
+      "effective_concurrent_requests",
+      "working_set_mb",
+      "usable_ram_mb",
+      "memory_feasible",
+      "network_payload_mbps_total"
+    ]
+  }
+}

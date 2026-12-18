@@ -1,0 +1,129 @@
+{
+  "user_request": "Generate natural spoken audio from incoming text for 80 requests per second, with 120 KB text payloads and 5 MB working memory per request.",
+  "predicted_workload": {
+    "task": "speech_synthesis",
+    "request_rate_rps": 80.0,
+    "base_work_factor": 12.0,
+    "load_scale": 14.976777,
+    "normalized_work_factor": 179.72132,
+    "lam_lb": 14377.706,
+    "payload_kb": 120.0,
+    "payload_per_work_unit_kb": 0.6677,
+    "memory_per_request_mb": 5.0,
+    "load_balancer_transfer_payload_kb": 0.6677,
+    "is_bursty": 1,
+    "burst_factor": 1.5,
+    "latency_target_ms": 1000.0,
+    "parallelism": 1,
+    "effective_concurrent_requests": 80,
+    "working_set_mb": 400.0,
+    "deployment_preference": "minimum_nodes"
+  },
+  "predicted_cluster": {
+    "n": 3,
+    "deployment_mode": "cluster",
+    "load_balancer_required": true,
+    "planning_status": "feasible",
+    "node_type_counts": {
+      "pi1bplus_512_eth": 0,
+      "pi2b_1_eth": 0,
+      "pi_zero2w_512_wifi": 0,
+      "pi3bplus_1_eth": 0,
+      "pi4b_1_eth": 0,
+      "pi4b_2_eth": 0,
+      "pi4b_4_eth": 0,
+      "pi4b_8_eth": 0,
+      "pi5_2_eth": 3,
+      "pi5_4_eth": 0,
+      "pi5_8_eth": 0,
+      "pi5_16_eth": 0
+    },
+    "nodes": [
+      {
+        "node_id": "pi1",
+        "model": "Raspberry Pi 5",
+        "node_type_id": "pi5_2_eth",
+        "generation": 5,
+        "ram_gb": 2.0,
+        "cpu": "Cortex-A76",
+        "cpu_cores": 4,
+        "cpu_ghz": 2.4,
+        "network_type": "ethernet",
+        "network_mbps": 940.0,
+        "mu": 10945.45,
+        "capacity": 524,
+        "transfer_time": 5.68e-06,
+        "effective_capacity": 10945.45,
+        "role": "worker"
+      },
+      {
+        "node_id": "pi2",
+        "model": "Raspberry Pi 5",
+        "node_type_id": "pi5_2_eth",
+        "generation": 5,
+        "ram_gb": 2.0,
+        "cpu": "Cortex-A76",
+        "cpu_cores": 4,
+        "cpu_ghz": 2.4,
+        "network_type": "ethernet",
+        "network_mbps": 940.0,
+        "mu": 10945.45,
+        "capacity": 524,
+        "transfer_time": 5.68e-06,
+        "effective_capacity": 10945.45,
+        "role": "worker"
+      },
+      {
+        "node_id": "pi3",
+        "model": "Raspberry Pi 5",
+        "node_type_id": "pi5_2_eth",
+        "generation": 5,
+        "ram_gb": 2.0,
+        "cpu": "Cortex-A76",
+        "cpu_cores": 4,
+        "cpu_ghz": 2.4,
+        "network_type": "ethernet",
+        "network_mbps": 940.0,
+        "mu": 10945.45,
+        "capacity": 524,
+        "transfer_time": 5.68e-06,
+        "effective_capacity": 10945.45,
+        "role": "worker"
+      }
+    ]
+  },
+  "resource_checks": {
+    "effective_concurrent_requests": 80,
+    "working_set_mb": 400.0,
+    "usable_ram_mb": 5836.8,
+    "total_mu": 32836.35,
+    "total_effective_capacity": 32836.35,
+    "effective_utilization": 0.437859,
+    "per_node_concurrency": 27,
+    "per_node_working_set_mb": 135.0,
+    "memory_feasible": true,
+    "network_feasible": true
+  },
+  "load_balancer_input": {
+    "mu": [
+      10945.45,
+      10945.45,
+      10945.45
+    ],
+    "n": 3,
+    "lam": 14377.706,
+    "transfer_time": [
+      5.68e-06,
+      5.68e-06,
+      5.68e-06
+    ],
+    "capacity": [
+      524,
+      524,
+      524
+    ],
+    "is_bursty": 1,
+    "burst_factor": 1.5,
+    "payload_per_work_unit_kb": 0.6677
+  }
+}

@@ -1,0 +1,116 @@
+.toast-layer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  padding: 18px 16px 0;
+  pointer-events: none;
+}
+
+.toast {
+  --glow: 124, 58, 237;           /* royal purple glow (#7C3AED) */
+  --halo: 88, 28, 135;            /* deeper purple outer haze */
+  --icon: #fb7185;                /* icon colour carries the meaning (red = error) */
+  --icon-rgb: 244, 63, 94;
+  pointer-events: auto;
+  width: 100%;
+  max-width: 470px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 12px 14px 14px;
+  border-radius: 14px;
+  background: linear-gradient(160deg, rgba(22, 20, 44, 0.97), rgba(12, 14, 30, 0.97));
+  border: 1px solid rgba(var(--glow), 0.45);
+  box-shadow:
+    0 0 0 1px rgba(var(--glow), 0.10),
+    0 12px 32px -6px rgba(var(--glow), 0.60),
+    0 0 48px 4px rgba(var(--glow), 0.32),
+    0 0 100px 14px rgba(var(--halo), 0.22);
+  backdrop-filter: blur(10px);
+  animation: toast-drop 0.45s cubic-bezier(0.22, 1.2, 0.36, 1) both;
+}
+
+.toast.leaving {
+  animation: toast-lift 0.28s ease-in forwards;
+}
+
+.toast-locked, .toast-suspended {
+  --icon: #c4b5fd;                /* lavender */
+  --icon-rgb: 167, 139, 250;
+}
+
+.toast-success {
+  --icon: #34d399;
+  --icon-rgb: 52, 211, 153;
+}
+
+.toast-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--icon);
+  background: rgba(var(--icon-rgb), 0.14);
+  border: 1px solid rgba(var(--icon-rgb), 0.32);
+}
+
+.toast-text {
+  flex: 1;
+  min-width: 0;
+  padding-top: 1px;
+}
+
+.toast-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.toast-message {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: #cbd5e1;
+  margin-top: 3px;
+}
+
+.toast-close {
+  flex-shrink: 0;
+  margin-left: auto;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #94a3b8;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.toast-close:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+}
+
+@keyframes toast-drop {
+  from { transform: translateY(-140%); opacity: 0; }
+  to   { transform: translateY(0);     opacity: 1; }
+}
+
+@keyframes toast-lift {
+  from { transform: translateY(0);     opacity: 1; }
+  to   { transform: translateY(-140%); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .toast, .toast.leaving { animation-duration: 0.01s; }
+}

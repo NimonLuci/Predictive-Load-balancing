@@ -1,0 +1,31 @@
+{
+  "problem": "Model 1: natural-language workload request -> concrete Raspberry Pi deployment -> parameters consumed by the downstream load-balancer model.",
+  "input_fields": ["task", "domain", "request_rate_rps", "payload_kb", "memory_per_request_mb", "is_bursty", "burst_factor", "latency_target_ms", "parallelism", "deployment_preference", "base_work_factor", "load_scale", "normalized_work_factor", "lam_lb"],
+  "output_fields": ["n", "deployment_mode", "load_balancer_required", "planning_status", "cluster_nodes", "node_type_counts", "mu", "capacity", "lam", "transfer_time", "effective_capacity", "payload_per_work_unit_kb"],
+  "atomic_tasks": [
+    "web_api", "database", "cache", "mqtt", "object_detection", "image_classification", "ocr", "speech_to_text", "video_transcoding", "video_streaming", "image_processing", "log_processing", "text_processing", "compression", "fft", "matrix_compute", "monte_carlo", "sensor_aggregation", "file_service", "cluster_monitoring", "model_inference", "map_reduce",
+    "image_segmentation", "speech_synthesis", "audio_classification", "nlp_classification", "translation", "summarization", "llm_inference", "recommendation", "time_series_forecasting", "anomaly_detection", "graph_processing", "video_processing", "scientific_simulation", "numerical_optimization", "etl_data_processing", "encryption", "signal_processing", "scientific_engineering_workloads"
+  ],
+  "composite_tasks": ["camera_to_database_pipeline", "sensor_to_database_pipeline", "api_cache_database_pipeline", "multimodal_ai_pipeline"],
+  "task_count": 44,
+  "new_v2_5_tasks": ["image_segmentation", "speech_synthesis", "audio_classification", "nlp_classification", "translation", "summarization", "llm_inference", "recommendation", "time_series_forecasting", "anomaly_detection", "graph_processing", "video_processing", "scientific_simulation", "numerical_optimization", "etl_data_processing", "encryption", "signal_processing", "scientific_engineering_workloads"],
+  "task_boundary_notes": {
+    "llm_inference": "Generic large-language-model serving/generation. Specific user objectives such as translation or summarization take precedence.",
+    "model_inference": "General ML/model inference when a more specific workload class is not identified.",
+    "video_processing": "Generic frame/video operations when the request is not specifically transcoding or streaming and not object detection.",
+    "scientific_simulation": "Iterative computational simulation/modeling. Monte Carlo remains its own specific class.",
+    "scientific_engineering_workloads": "Scientific/engineering computation without the more specific simulation or optimization semantics.",
+    "signal_processing": "General digital signal/waveform processing. FFT remains its own specific workload class.",
+    "etl_data_processing": "Extract/transform/load and data-preparation flows distinct from log processing and map-reduce.",
+    "nlp_classification": "Natural-language/text classification such as intent, topic, sentiment, or document classification."
+  },
+  "real_device_policy": "Model 1 only emits real Raspberry Pi configurations. Synthetic interp_* mu values from Model 2 are never emitted.",
+  "cluster_policy": "Homogeneous and heterogeneous configurations are both supported. Explicit heterogeneous preference selects a mixed-device solution when feasible.",
+  "downstream_interface": {
+    "fields": ["mu", "n", "lam", "transfer_time", "capacity", "is_bursty", "payload_per_work_unit_kb"],
+    "arrays_are_per_node": true,
+    "single_pi_behavior": "load_balancer_required=false",
+    "note": "transfer_time is computed from task-specific payload_per_work_unit_kb; downstream Model 2 must consume heterogeneous per-node arrays."
+  },
+  "derived_fields": ["base_work_factor", "load_scale", "normalized_work_factor", "lam_lb", "payload_per_work_unit_kb"]
+}

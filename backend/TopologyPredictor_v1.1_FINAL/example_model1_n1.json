@@ -1,0 +1,39 @@
+{
+  "user_request": "I want to predict future electricity demand from historical hourly measurements.",
+  "predicted_workload": {
+    "task": "time_series_forecasting",
+    "parallelism": 1
+  },
+  "predicted_cluster": {
+    "n": 1,
+    "nodes": [
+      {
+        "node_id": "pi1",
+        "model": "Raspberry Pi 3 Model B+",
+        "node_type_id": "pi3bplus_1_eth",
+        "generation": 3,
+        "ram_gb": 1.0,
+        "cpu": "Cortex-A53",
+        "cpu_cores": 4,
+        "cpu_ghz": 1.4,
+        "network_type": "ethernet",
+        "network_mbps": 300.0,
+        "mu": 2459.22,
+        "capacity": 262,
+        "transfer_time": 1.526e-05,
+        "effective_capacity": 2459.22,
+        "role": "worker"
+      }
+    ]
+  },
+  "load_balancer_input": {
+    "mu": [2459.22],
+    "n": 1,
+    "lam": 1048.374,
+    "transfer_time": [1.526e-05],
+    "capacity": [262],
+    "is_bursty": 0,
+    "burst_factor": 1.0,
+    "payload_per_work_unit_kb": 0.572315
+  }
+}

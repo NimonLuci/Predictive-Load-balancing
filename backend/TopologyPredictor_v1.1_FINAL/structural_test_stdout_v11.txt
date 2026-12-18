@@ -1,0 +1,10 @@
+PASS: n=1 special case
+PASS: n=2 point-to-point special case + normalized schema
+PASS: n=3 canonical equivalence handling
+PASS: n=4 heterogeneous configuration + five concurrent candidates
+PASS: all 163 distinct Model-1 cluster configurations fully analyzed
+  n=1: 12 configs
+  n=2: 22 configs
+  n>=3: 129 configs
+  elapsed: 1.375 s
+  results: /mnt/data/TopologyPredictor_v1.1_FINAL/topology_predictor_all_163_results_v11.json

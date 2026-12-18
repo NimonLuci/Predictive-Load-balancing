@@ -1,0 +1,367 @@
+{
+  "input_validation": {
+    "valid": true,
+    "n": 9,
+    "node_count_matches_n": true,
+    "topology_required": true
+  },
+  "model1_reference": {
+    "lam": 44930.329949,
+    "is_bursty": 1,
+    "burst_factor": 1.5,
+    "payload_per_work_unit_kb": 1.112834,
+    "parallelism": 8
+  },
+  "nodes": [
+    {
+      "node_id": "pi1",
+      "node_type_id": "pi5_4_eth",
+      "model": "Raspberry Pi 5",
+      "effective_capacity": 10945.45,
+      "network_mbps": 940.0,
+      "ram_gb": 4.0,
+      "capacity": 1048.0
+    },
+    {
+      "node_id": "pi2",
+      "node_type_id": "pi5_4_eth",
+      "model": "Raspberry Pi 5",
+      "effective_capacity": 10945.45,
+      "network_mbps": 940.0,
+      "ram_gb": 4.0,
+      "capacity": 1048.0
+    },
+    {
+      "node_id": "pi3",
+      "node_type_id": "pi5_4_eth",
+      "model": "Raspberry Pi 5",
+      "effective_capacity": 10945.45,
+      "network_mbps": 940.0,
+      "ram_gb": 4.0,
+      "capacity": 1048.0
+    },
+    {
+      "node_id": "pi4",
+      "node_type_id": "pi5_4_eth",
+      "model": "Raspberry Pi 5",
+      "effective_capacity": 10945.45,
+      "network_mbps": 940.0,
+      "ram_gb": 4.0,
+      "capacity": 1048.0
+    },
+    {
+      "node_id": "pi5",
+      "node_type_id": "pi5_4_eth",
+      "model": "Raspberry Pi 5",
+      "effective_capacity": 10945.45,
+      "network_mbps": 940.0,
+      "ram_gb": 4.0,
+      "capacity": 1048.0
+    },
+    {
+      "node_id": "pi6",
+      "node_type_id": "pi5_4_eth",
+      "model": "Raspberry Pi 5",
+      "effective_capacity": 10945.45,
+      "network_mbps": 940.0,
+      "ram_gb": 4.0,
+      "capacity": 1048.0
+    },
+    {
+      "node_id": "pi7",
+      "node_type_id": "pi5_4_eth",
+      "model": "Raspberry Pi 5",
+      "effective_capacity": 10945.45,
+      "network_mbps": 940.0,
+      "ram_gb": 4.0,
+      "capacity": 1048.0
+    },
+    {
+      "node_id": "pi8",
+      "node_type_id": "pi5_4_eth",
+      "model": "Raspberry Pi 5",
+      "effective_capacity": 10945.45,
+      "network_mbps": 940.0,
+      "ram_gb": 4.0,
+      "capacity": 1048.0
+    },
+    {
+      "node_id": "pi9",
+      "node_type_id": "pi5_4_eth",
+      "model": "Raspberry Pi 5",
+      "effective_capacity": 10945.45,
+      "network_mbps": 940.0,
+      "ram_gb": 4.0,
+      "capacity": 1048.0
+    }
+  ],
+  "topology_required": true,
+  "selection_method": "parallel_topology_simulation_and_min_cost_selection",
+  "simulation_assumptions": {
+    "traffic_model": "equal_pairwise_inter_node_traffic",
+    "burst_scaling_uses_burst_factor": true,
+    "network_payload_basis": "lam * payload_per_work_unit_kb",
+    "fixed_hop_latency_ms": 0.05,
+    "objective_weights": {
+      "mean_path_latency_ms": 1.0,
+      "p95_path_latency_ms": 0.5,
+      "resource_load_imbalance": 2.0,
+      "overload_fraction": 5.0
+    },
+    "small_n_equivalent_graphs_deduplicated": true,
+    "hybrid_definition": "grouped local stars with a ring-connected center backbone"
+  },
+  "candidate_results": [
+    {
+      "topology": "mesh",
+      "equivalent_topologies": [
+        "mesh"
+      ],
+      "feasible": true,
+      "mean_path_latency_ms": 0.05969822992340426,
+      "p95_path_latency_ms": 0.05969822992340426,
+      "resource_load_imbalance": 0.08642269295866398,
+      "max_resource_utilization": 0.24692197988189707,
+      "overload_fraction": 0.0,
+      "topology_cost": 0.26239273080243436,
+      "edge_count": 36,
+      "hop_count_mean": 1.0,
+      "notes": []
+    },
+    {
+      "topology": "ring",
+      "equivalent_topologies": [
+        "ring"
+      ],
+      "feasible": true,
+      "mean_path_latency_ms": 0.14924557480851067,
+      "p95_path_latency_ms": 0.23879291969361705,
+      "resource_load_imbalance": 0.15432623742618568,
+      "max_resource_utilization": 0.6173049497047427,
+      "overload_fraction": 0.0,
+      "topology_cost": 0.5772945095076906,
+      "edge_count": 9,
+      "hop_count_mean": 2.5,
+      "notes": []
+    },
+    {
+      "topology": "bus",
+      "equivalent_topologies": [
+        "bus"
+      ],
+      "feasible": false,
+      "mean_path_latency_ms": 0.19899409974468088,
+      "p95_path_latency_ms": 0.41788760946382986,
+      "resource_load_imbalance": 0.3399850559687769,
+      "max_resource_utilization": 1.2346098994094852,
+      "overload_fraction": 0.03841764543089134,
+      "topology_cost": Infinity,
+      "edge_count": 8,
+      "hop_count_mean": 3.3333333333333335,
+      "notes": [
+        "shared bus backbone modeled as a common bandwidth bottleneck"
+      ]
+    },
+    {
+      "topology": "hybrid",
+      "equivalent_topologies": [
+        "hybrid"
+      ],
+      "feasible": false,
+      "mean_path_latency_ms": 0.12437131234042553,
+      "p95_path_latency_ms": 0.17909468977021278,
+      "resource_load_imbalance": 0.2969861319830447,
+      "max_resource_utilization": 1.0494184144980625,
+      "overload_fraction": 0.00823640241634375,
+      "topology_cost": Infinity,
+      "edge_count": 9,
+      "hop_count_mean": 2.0833333333333335,
+      "notes": [
+        "hybrid = grouped local stars with a ring-connected center backbone"
+      ]
+    },
+    {
+      "topology": "star",
+      "equivalent_topologies": [
+        "star"
+      ],
+      "feasible": false,
+      "mean_path_latency_ms": 0.10613018653049647,
+      "p95_path_latency_ms": 0.11939645984680852,
+      "resource_load_imbalance": 0.4066950256878305,
+      "max_resource_utilization": 1.9753758390551768,
+      "overload_fraction": 0.05737504935618687,
+      "topology_cost": Infinity,
+      "edge_count": 8,
+      "hop_count_mean": 1.7777777777777777,
+      "notes": [
+        "highest-capacity Pi selected as star center"
+      ]
+    }
+  ],
+  "candidate_simulation_count": 5,
+  "candidate_label_count": 5,
+  "selected_topology": "mesh",
+  "selection_status": "selected",
+  "topology_graph": {
+    "nodes": [
+      "pi1",
+      "pi2",
+      "pi3",
+      "pi4",
+      "pi5",
+      "pi6",
+      "pi7",
+      "pi8",
+      "pi9"
+    ],
+    "edges": [
+      [
+        "pi1",
+        "pi2"
+      ],
+      [
+        "pi1",
+        "pi3"
+      ],
+      [
+        "pi1",
+        "pi4"
+      ],
+      [
+        "pi1",
+        "pi5"
+      ],
+      [
+        "pi1",
+        "pi6"
+      ],
+      [
+        "pi1",
+        "pi7"
+      ],
+      [
+        "pi1",
+        "pi8"
+      ],
+      [
+        "pi1",
+        "pi9"
+      ],
+      [
+        "pi2",
+        "pi3"
+      ],
+      [
+        "pi2",
+        "pi4"
+      ],
+      [
+        "pi2",
+        "pi5"
+      ],
+      [
+        "pi2",
+        "pi6"
+      ],
+      [
+        "pi2",
+        "pi7"
+      ],
+      [
+        "pi2",
+        "pi8"
+      ],
+      [
+        "pi2",
+        "pi9"
+      ],
+      [
+        "pi3",
+        "pi4"
+      ],
+      [
+        "pi3",
+        "pi5"
+      ],
+      [
+        "pi3",
+        "pi6"
+      ],
+      [
+        "pi3",
+        "pi7"
+      ],
+      [
+        "pi3",
+        "pi8"
+      ],
+      [
+        "pi3",
+        "pi9"
+      ],
+      [
+        "pi4",
+        "pi5"
+      ],
+      [
+        "pi4",
+        "pi6"
+      ],
+      [
+        "pi4",
+        "pi7"
+      ],
+      [
+        "pi4",
+        "pi8"
+      ],
+      [
+        "pi4",
+        "pi9"
+      ],
+      [
+        "pi5",
+        "pi6"
+      ],
+      [
+        "pi5",
+        "pi7"
+      ],
+      [
+        "pi5",
+        "pi8"
+      ],
+      [
+        "pi5",
+        "pi9"
+      ],
+      [
+        "pi6",
+        "pi7"
+      ],
+      [
+        "pi6",
+        "pi8"
+      ],
+      [
+        "pi6",
+        "pi9"
+      ],
+      [
+        "pi7",
+        "pi8"
+      ],
+      [
+        "pi7",
+        "pi9"
+      ],
+      [
+        "pi8",
+        "pi9"
+      ]
+    ],
+    "shared_resources": []
+  },
+  "explanation": "All structurally distinct topology candidates were evaluated concurrently for this exact Model-1 output; the feasible candidate with the lowest topology cost was selected."
+}

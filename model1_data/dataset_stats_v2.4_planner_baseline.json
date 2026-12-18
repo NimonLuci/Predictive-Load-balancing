@@ -1,0 +1,80 @@
+{
+  "records": 31569,
+  "splits": {
+    "train": 29136,
+    "validation": 1247,
+    "test": 1186
+  },
+  "training_language": "train.jsonl (29,136 records; language-diverse + targeted augmentation)",
+  "tasks": {
+    "log_processing": 1070,
+    "image_classification": 1234,
+    "speech_to_text": 1194,
+    "mqtt": 1245,
+    "sensor_aggregation": 1185,
+    "file_service": 1171,
+    "multimodal_ai_pipeline": 1554,
+    "matrix_compute": 1099,
+    "cluster_monitoring": 1154,
+    "image_processing": 1102,
+    "video_streaming": 1232,
+    "api_cache_database_pipeline": 1443,
+    "camera_to_database_pipeline": 1628,
+    "model_inference": 1165,
+    "cache": 1135,
+    "database": 1229,
+    "fft": 1100,
+    "ocr": 1138,
+    "object_detection": 1239,
+    "video_transcoding": 1155,
+    "text_processing": 1090,
+    "monte_carlo": 1114,
+    "sensor_to_database_pipeline": 1500,
+    "web_api": 1152,
+    "compression": 1151,
+    "map_reduce": 1090
+  },
+  "deployment_mode": {
+    "cluster": 15435,
+    "single_pi": 16134
+  },
+  "node_types": {
+    "pi4b_1_eth": 10319,
+    "pi_zero2w_512_wifi": 3603,
+    "pi3bplus_1_eth": 7217,
+    "pi5_4_eth": 1232,
+    "pi5_2_eth": 100972,
+    "pi2b_1_eth": 1538,
+    "pi1bplus_512_eth": 1381,
+    "pi5_8_eth": 772,
+    "pi4b_8_eth": 336,
+    "pi4b_2_eth": 374,
+    "pi4b_4_eth": 367,
+    "pi5_16_eth": 408
+  },
+  "mu_values_used": [
+    24.3,
+    157.8,
+    2459.22,
+    4800.0,
+    5900.85,
+    10945.45
+  ],
+  "capacity_values": [
+    131,
+    262,
+    524,
+    1048,
+    2097,
+    4194
+  ],
+  "transfer_time_values_legacy_50kb": [
+    0.00042553,
+    0.00133333,
+    0.00421053,
+    0.01142857
+  ],
+  "physical_validation": false,
+  "avg_nodes": 4.0711,
+  "max_nodes": 20
+}

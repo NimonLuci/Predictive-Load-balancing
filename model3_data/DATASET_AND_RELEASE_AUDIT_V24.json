@@ -1,0 +1,48 @@
+{
+  "dataset_rows": 77517,
+  "dataset_columns": 211,
+  "unique_situations": 957,
+  "topology_counts": {
+    "ring": 14823,
+    "star": 14823,
+    "bus": 14823,
+    "hybrid": 14823,
+    "mesh": 14823,
+    "point_to_point": 2754,
+    "none": 648
+  },
+  "split_counts": {
+    "train": 57753,
+    "test": 19764
+  },
+  "algorithm_counts": {
+    "ga": 34452,
+    "ql": 15312,
+    "threshold": 14355,
+    "dqn": 11484,
+    "lc": 957,
+    "rr": 957
+  },
+  "n_counts": {
+    "1": 648,
+    "2": 2754,
+    "3": 8505,
+    "4": 7290,
+    "5": 6075,
+    "6": 8100,
+    "8": 8910,
+    "10": 11340,
+    "12": 9315,
+    "16": 6075,
+    "20": 8505
+  },
+  "duplicate_situation_algorithm_params": 0,
+  "rows_per_situation": {
+    "81": 957
+  },
+  "bad_topology_special_cases": 0,
+  "model_file_sha256": "fc6e2dcf245ecc9de5ccf83199ff5975a97a61a8a714eb63f8bb1485a179600b",
+  "dataset_file_sha256": "5c5f5c844c70eccfd3c9687e95e04f97b1bbc0d2c1ca593bb7b090a49307c734",
+  "model_features": 189,
+  "situations_json_count": 957
+}

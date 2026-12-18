@@ -1,0 +1,14 @@
+# Pinned to the exact versions this was verified to run under in this session.
+#
+# IMPORTANT: model1_hybrid_v2_48.joblib was pickled under scikit-learn 1.8.0.
+# Loading it under a newer sklearn (e.g. 1.9.x) raises
+# `ModuleNotFoundError: No module named '_loss'` because of an internal
+# sklearn module path change between versions. Keep scikit-learn==1.8.0
+# unless you re-train/re-pickle the model.
+flask==3.1.3
+flask-cors==6.0.5
+scikit-learn==1.8.0
+numba==0.68.1
+joblib==1.6.0
+numpy==2.5.3
+pandas==3.0.5

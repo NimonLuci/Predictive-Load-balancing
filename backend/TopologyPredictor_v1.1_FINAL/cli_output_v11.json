@@ -1,0 +1,196 @@
+{
+  "input_validation": {
+    "valid": true,
+    "n": 3,
+    "node_count_matches_n": true,
+    "topology_required": true
+  },
+  "model1_reference": {
+    "lam": 14377.706,
+    "is_bursty": 1,
+    "burst_factor": 1.5,
+    "payload_per_work_unit_kb": 0.6677,
+    "parallelism": 1
+  },
+  "nodes": [
+    {
+      "node_id": "pi1",
+      "node_type_id": "pi5_2_eth",
+      "model": "Raspberry Pi 5",
+      "effective_capacity": 10945.45,
+      "network_mbps": 940.0,
+      "ram_gb": 2.0,
+      "capacity": 524.0
+    },
+    {
+      "node_id": "pi2",
+      "node_type_id": "pi5_2_eth",
+      "model": "Raspberry Pi 5",
+      "effective_capacity": 10945.45,
+      "network_mbps": 940.0,
+      "ram_gb": 2.0,
+      "capacity": 524.0
+    },
+    {
+      "node_id": "pi3",
+      "node_type_id": "pi5_2_eth",
+      "model": "Raspberry Pi 5",
+      "effective_capacity": 10945.45,
+      "network_mbps": 940.0,
+      "ram_gb": 2.0,
+      "capacity": 524.0
+    }
+  ],
+  "topology_required": true,
+  "selection_method": "parallel_topology_simulation_and_min_cost_selection",
+  "simulation_assumptions": {
+    "traffic_model": "equal_pairwise_inter_node_traffic",
+    "burst_scaling_uses_burst_factor": true,
+    "network_payload_basis": "lam * payload_per_work_unit_kb",
+    "fixed_hop_latency_ms": 0.05,
+    "objective_weights": {
+      "mean_path_latency_ms": 1.0,
+      "p95_path_latency_ms": 0.5,
+      "resource_load_imbalance": 2.0,
+      "overload_fraction": 5.0
+    },
+    "small_n_equivalent_graphs_deduplicated": true,
+    "hybrid_definition": "grouped local stars with a ring-connected center backbone"
+  },
+  "candidate_results": [
+    {
+      "topology": "ring",
+      "equivalent_topologies": [
+        "hybrid",
+        "mesh",
+        "ring"
+      ],
+      "simulated": true,
+      "feasible": true,
+      "mean_path_latency_ms": 0.055818934468085106,
+      "p95_path_latency_ms": 0.055818934468085106,
+      "resource_load_imbalance": 0.020915732253848508,
+      "max_resource_utilization": 0.08366292901539403,
+      "overload_fraction": 0.0,
+      "topology_cost": 0.12555986620982468,
+      "edge_count": 3,
+      "hop_count_mean": 1.0,
+      "notes": [],
+      "canonical_topology": "ring",
+      "is_alias": false
+    },
+    {
+      "topology": "mesh",
+      "equivalent_topologies": [
+        "hybrid",
+        "mesh",
+        "ring"
+      ],
+      "simulated": true,
+      "feasible": true,
+      "mean_path_latency_ms": 0.055818934468085106,
+      "p95_path_latency_ms": 0.055818934468085106,
+      "resource_load_imbalance": 0.020915732253848508,
+      "max_resource_utilization": 0.08366292901539403,
+      "overload_fraction": 0.0,
+      "topology_cost": 0.12555986620982468,
+      "edge_count": 3,
+      "hop_count_mean": 1.0,
+      "notes": [],
+      "canonical_topology": "ring",
+      "is_alias": true
+    },
+    {
+      "topology": "hybrid",
+      "equivalent_topologies": [
+        "hybrid",
+        "mesh",
+        "ring"
+      ],
+      "simulated": true,
+      "feasible": true,
+      "mean_path_latency_ms": 0.055818934468085106,
+      "p95_path_latency_ms": 0.055818934468085106,
+      "resource_load_imbalance": 0.020915732253848508,
+      "max_resource_utilization": 0.08366292901539403,
+      "overload_fraction": 0.0,
+      "topology_cost": 0.12555986620982468,
+      "edge_count": 3,
+      "hop_count_mean": 1.0,
+      "notes": [],
+      "canonical_topology": "ring",
+      "is_alias": true
+    },
+    {
+      "topology": "bus",
+      "equivalent_topologies": [
+        "bus"
+      ],
+      "simulated": true,
+      "feasible": true,
+      "mean_path_latency_ms": 0.0744252459574468,
+      "p95_path_latency_ms": 0.10605597548936169,
+      "resource_load_imbalance": 0.03194930875623003,
+      "max_resource_utilization": 0.16732585803078806,
+      "overload_fraction": 0.0,
+      "topology_cost": 0.1913518512145877,
+      "edge_count": 2,
+      "hop_count_mean": 1.3333333333333333,
+      "notes": [
+        "shared bus backbone modeled as a common bandwidth bottleneck"
+      ],
+      "canonical_topology": "bus",
+      "is_alias": false
+    },
+    {
+      "topology": "star",
+      "equivalent_topologies": [
+        "star"
+      ],
+      "simulated": true,
+      "feasible": true,
+      "mean_path_latency_ms": 0.0744252459574468,
+      "p95_path_latency_ms": 0.10605597548936169,
+      "resource_load_imbalance": 0.03346517160615761,
+      "max_resource_utilization": 0.16732585803078806,
+      "overload_fraction": 0.0,
+      "topology_cost": 0.19438357691444286,
+      "edge_count": 2,
+      "hop_count_mean": 1.3333333333333333,
+      "notes": [
+        "highest-capacity Pi selected as star center"
+      ],
+      "canonical_topology": "star",
+      "is_alias": false
+    }
+  ],
+  "candidate_simulation_count": 3,
+  "candidate_physical_graph_count": 3,
+  "candidate_label_count": 5,
+  "selected_topology_canonical": "ring",
+  "selection_status": "selected",
+  "selected_topology": "ring",
+  "topology_graph": {
+    "nodes": [
+      "pi1",
+      "pi2",
+      "pi3"
+    ],
+    "edges": [
+      [
+        "pi1",
+        "pi2"
+      ],
+      [
+        "pi1",
+        "pi3"
+      ],
+      [
+        "pi2",
+        "pi3"
+      ]
+    ],
+    "shared_resources": []
+  },
+  "explanation": "All structurally distinct topology candidates were evaluated concurrently for this exact Model-1 output; the feasible candidate with the lowest topology cost was selected."
+}

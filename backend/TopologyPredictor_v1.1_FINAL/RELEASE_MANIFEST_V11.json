@@ -1,0 +1,25 @@
+{
+  "release": "TopologyPredictor_v1.1_FINAL",
+  "version": "1.1.0",
+  "purpose": "Model 1 v2.48 -> topology analysis/selection component",
+  "fixes": [
+    "n=2 now returns one normalized point_to_point candidate schema",
+    "n=3 equivalent topology aliases no longer compete as separate physical graphs",
+    "n=3 selection uses deterministic canonical representatives",
+    "candidate results always include the simulated field for schema consistency",
+    "selected topology graph resolves through canonical topology"
+  ],
+  "validation": {
+    "structural_163_configurations": true,
+    "n1_configs": 12,
+    "n2_configs": 22,
+    "n_ge3_configs": 129,
+    "fresh_model1_to_topology_cases": 8,
+    "fresh_schema_all_ok": true,
+    "fresh_n1_cases": 1,
+    "fresh_n2_cases": 1,
+    "fresh_n_ge3_cases": 6,
+    "cli_smoke_test": true
+  },
+  "scope_note": "The topology simulator is still the standalone network-level baseline. Model 2 has not yet been modified to include topology; that is the next stage."
+}

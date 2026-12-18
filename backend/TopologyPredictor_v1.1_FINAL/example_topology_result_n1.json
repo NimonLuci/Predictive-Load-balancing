@@ -1,0 +1,37 @@
+{
+  "input_validation": {
+    "valid": true,
+    "n": 1,
+    "node_count_matches_n": true,
+    "topology_required": false
+  },
+  "model1_reference": {
+    "lam": 1048.374,
+    "is_bursty": 0,
+    "burst_factor": 1.0,
+    "payload_per_work_unit_kb": 0.572315,
+    "parallelism": 1
+  },
+  "nodes": [
+    {
+      "node_id": "pi1",
+      "node_type_id": "pi3bplus_1_eth",
+      "model": "Raspberry Pi 3 Model B+",
+      "effective_capacity": 2459.22,
+      "network_mbps": 300.0,
+      "ram_gb": 1.0,
+      "capacity": 262.0
+    }
+  ],
+  "topology_required": false,
+  "selected_topology": "none",
+  "selection_method": "single_node_special_case",
+  "candidate_results": [],
+  "topology_graph": {
+    "nodes": [
+      "pi1"
+    ],
+    "edges": []
+  },
+  "explanation": "Only one Pi is present; no inter-Pi topology is required."
+}
